@@ -1,0 +1,1 @@
+![Products matrix](https://github.com/TAISPL2021/GeneralProductsSF/blob/main/Diagrams/ProductoXcasoUso.jpeg)
