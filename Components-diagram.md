@@ -1,0 +1,1 @@
+![Components diagram](https://github.com/TAISPL2021/GeneralProductsSF/blob/main/Diagrams/componentes.drawio.png)
