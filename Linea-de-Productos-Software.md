@@ -39,4 +39,4 @@ Línea de Productos de Software
 		| 	  Administración| Gestión de Inventarios| ||**x**|
 		| 	  Administración| Promoción| ||**x**|
 		| 	  Pago Electrónico| Gestión de Pagos| ||**x**|
-		| 	  Reportes General| Gestión de Reportes| |**x**|**x**|
+		| 	  Reportes| Gestión de Reportes| |**x**|**x**|
