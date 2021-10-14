@@ -1,3 +1,5 @@
+![Version](https://img.shields.io/badge/Version-1.0.0-green)
+
 Para la correcta interpretación del diagrama es necesario entender la nomenclatura que en el se encuentra :
 
 ### Tipos de usuario
