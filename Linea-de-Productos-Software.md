@@ -2,9 +2,7 @@
 
 Línea de Productos de Software
 
- 1. Descripción
-
- 2.  Activos
+ 1.  Activos
 	 
 	 - Autenticación
 		 - Registro
@@ -19,14 +17,14 @@ Línea de Productos de Software
 	 - Pago Electrónico
 	 - Reportes
 	
- 3. Restricciones
+ 2. Restricciones
 	 - Pedidos **Incluye** Facturación
 	 - Pago Electrónico **Incluye** (Facturación && Pedidos)
- 4. Variabilidad
+ 3. Variabilidad
 	- #Total de Configuraciones= 336 
 	- #Total de Configuraciones (Todo Opcional) = 1024
 	- Factor de Variabilidad = 0.33
- 5. Familia de Productos
+ 4. Familia de Productos
 	- 1era Version
 		|      Subsistema| Caso de uso| P1 - Básico | P2 - Intermedio |P3 - Completo|
 		| :---: | :---: | :---: |:---: |:---: |
