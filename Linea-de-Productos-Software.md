@@ -4,37 +4,37 @@ Línea de Productos de Software
 
 ## 1.  Activos
 	 
-	 - Autenticación
-		 - Registro
-		 - Cuenta
-		 - Administración de Usuarios
-	 - Catalogo
-		 - Listado Productos
-		 - Pedidos
-	 - Administración
-		 - Facturación
-		 - Inventarios
-	 - Pago Electrónico
-	 - Reportes
+- Autenticación
+  - Registro
+  - Cuenta
+  - Administración de Usuarios
+- Catalogo
+  - Listado Productos
+  - Pedidos
+- Administración
+  - Facturación
+  - Inventarios
+- Pago Electrónico
+- Reportes
 	
 ## 2. Restricciones
-	 - Pedidos **Incluye** Facturación
-	 - Pago Electrónico **Incluye** (Facturación && Pedidos)
+- Pedidos **Incluye** Facturación
+- Pago Electrónico **Incluye** (Facturación && Pedidos)
 ## 3. Variabilidad
-	- #Total de Configuraciones= 336 
-	- #Total de Configuraciones (Todo Opcional) = 1024
-	- Factor de Variabilidad = 0.33
+- #Total de Configuraciones= 336 
+- #Total de Configuraciones (Todo Opcional) = 1024
+- Factor de Variabilidad = 0.33
 ## 4. Familia de Productos
-	- 1era Version
-		|      Subsistema| Caso de uso| P1 - Básico | P2 - Intermedio |P3 - Completo|
-		| :---: | :---: | :---: |:---: |:---: |
-		| 	  Autenticación| Registro | **x**|**x**|**x**|
-		| 	  Autenticación| Gestionar Cuenta| **x**|**x**|**x**|
-		| 	  Autenticación| Administración de Usuario| |**x**|**x**|
-		| 	  Catálogo| Visualizar Productos |**x** |**x**|**x**|
-		| 	  Catálogo| Gestionar Pedidos | |**x**|**x**|
-		| 	  Administración| Facturación | |**x**|**x**|
-		| 	  Administración| Gestión de Inventarios| ||**x**|
-		| 	  Administración| Promoción| ||**x**|
-		| 	  Pago Electrónico| Gestión de Pagos| ||**x**|
-		| 	  Reportes| Gestión de Reportes| |**x**|**x**|
+- 1era Version
+	|      Subsistema| Caso de uso| P1 - Básico | P2 - Intermedio |P3 - Completo|
+	| :---: | :---: | :---: |:---: |:---: |
+	| 	  Autenticación| Registro | **x**|**x**|**x**|
+	| 	  Autenticación| Gestionar Cuenta| **x**|**x**|**x**|
+	| 	  Autenticación| Administración de Usuario| |**x**|**x**|
+	| 	  Catálogo| Visualizar Productos |**x** |**x**|**x**|
+	| 	  Catálogo| Gestionar Pedidos | |**x**|**x**|
+	| 	  Administración| Facturación | |**x**|**x**|
+	| 	  Administración| Gestión de Inventarios| ||**x**|
+	| 	  Administración| Promoción| ||**x**|
+	| 	  Pago Electrónico| Gestión de Pagos| ||**x**|
+	| 	  Reportes| Gestión de Reportes| |**x**|**x**|
