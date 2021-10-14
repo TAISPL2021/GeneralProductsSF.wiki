@@ -1,1 +1,1 @@
-[Home](https://github.com/TAISPL2021/GeneralProductsSF/wiki) | [Team Composition](https://github.com/TAISPL2021/GeneralProductsSF/wiki/About-TopicosPL-Team)
+[Pagina Inicio](https://github.com/TAISPL2021/GeneralProductsSF/wiki) | [Quienes Somos!](https://github.com/TAISPL2021/GeneralProductsSF/wiki/Quienes-Somos!)
