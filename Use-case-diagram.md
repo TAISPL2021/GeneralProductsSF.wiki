@@ -15,7 +15,7 @@ Para la correcta interpretación del diagrama es necesario entender la nomenclat
 - **Catálogo *(Kernel)*:** En este modulo se encuentran las funcionalidades de *Lista Productos* *(Kernel)* y *Pedidos* *(Optional)*. 
 - **Administración *(Optional)*:** En este modulo se encuentran las funcionalidades de *Facturación* *(Kernel)* , *Inventario* *(Kernel)* y Promoción *(Optional)*.
 - **Pagos electrónicos *(Optional)*:** Este módulo permitirá al usuario cliente realizar el pago de la orden mediante pagos en línea .
-- **Reportes *(opcional)*:** Este módulo permitirá al usuario administrador la gestión del/los reportes generados.
+- **Reportes *(optional)*:** Este módulo permitirá al usuario administrador la gestión del/los reportes generados.
 
 
 ![Use Case Diagram](https://github.com/TAISPL2021/GeneralProductsSF/blob/main/Diagrams/UseCase-diagram.png)
