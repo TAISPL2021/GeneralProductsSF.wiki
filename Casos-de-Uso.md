@@ -21,3 +21,5 @@ Para la correcta interpretación del diagrama es necesario entender la nomenclat
 
 
 ![Use Case Diagram](https://github.com/TAISPL2021/GeneralProductsSF/blob/main/Diagrams/UseCase-diagram.png)
+
+Para mayor información : [Historias de usuario](https://github.com/TAISPL2021/GeneralProductsSF/wiki/Historias-de-usuario)
