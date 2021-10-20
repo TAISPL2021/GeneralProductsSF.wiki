@@ -1,19 +1,23 @@
-![Version](https://img.shields.io/badge/Version-1.0.0-green)
+![Version](https://img.shields.io/badge/Version-2.0.0-green)
 
 Línea de Productos de Software
 
 ## 1.  Activos
 	 
 - Autenticación
-  - Registro
-  - Cuenta
-  - Administración de Usuarios
+  - RegistroDeUsuario
+  - GestionDePerfil
+  - InicioSesion
 - Catalogo
-  - Listado Productos
-  - Pedidos
+  - VisualizacionProductos
+  - BuscarProductos
+  - ComprarProductos
+- Inventario
 - Administración
   - Facturación
-  - Inventarios
+  - Promocion
+  - GestionDeUsuarios
+  - Pedidos
 - Pago Electrónico
 - Reportes
 	
@@ -40,3 +44,15 @@ Línea de Productos de Software
 	| 	  Administración| Promoción| ||**x**|
 	| 	  Pago Electrónico| Gestión de Pagos| ||**x**|
 	| 	  Reportes| Gestión de Reportes| |**x**|**x**|
+
+  - Producto #1 -> Básico
+
+       ![P1Basico](https://github.com/TAISPL2021/GeneralProductsSF/blob/main/Diagrams/SPL-TipoBasico.png)
+
+  - Producto #2 -> Intermedio
+
+       ![P1Basico](https://github.com/TAISPL2021/GeneralProductsSF/blob/main/Diagrams/SPL-TipoIntermedio.png)
+
+  - Producto #3 -> Completo
+
+       ![P1Basico](https://github.com/TAISPL2021/GeneralProductsSF/blob/main/Diagrams/SPL-TipoCompleto.png)
