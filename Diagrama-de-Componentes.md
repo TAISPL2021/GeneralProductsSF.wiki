@@ -4,19 +4,24 @@ Diagrama de Componentes
 
 Describe a grandes rasgos los componentes que intervienen dentro de los diferentes productos que pueden ser generados por la línea de productos de software (SPL).
 
+## Leyenda
+En este apartado, se indica el tipo la momeclatura para componentes **Kernel** o **Opcional**
+
+   ![Leyenda](https://github.com/TAISPL2021/GeneralProductsSF/blob/main/Diagrams/DC_Leyenda.png)
+
 ## Diagramas Componentes
 
 ### General
 
-   ![Diagrama de Componente](https://github.com/TAISPL2021/GeneralProductsSF/blob/main/Diagrams/DC_Full.png)
+   ![Diagrama de Componente Full](https://github.com/TAISPL2021/GeneralProductsSF/blob/main/Diagrams/DC_Full.png)
 
 ### Front-End
 
-   ![Diagrama de Componente](https://github.com/TAISPL2021/GeneralProductsSF/blob/main/Diagrams/DC_FrontEnd.png)
+   ![Diagrama de Componente Front End](https://github.com/TAISPL2021/GeneralProductsSF/blob/main/Diagrams/DC_FrontEnd.png)
 
 ### Back-End
 
-   ![Diagrama de Componente](https://github.com/TAISPL2021/GeneralProductsSF/blob/main/Diagrams/DC_BackEnd.png)
+   ![Diagrama de Componente Back End](https://github.com/TAISPL2021/GeneralProductsSF/blob/main/Diagrams/DC_BackEnd.png)
 
 ## Contratos
   - Autenticación
