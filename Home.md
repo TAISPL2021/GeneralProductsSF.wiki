@@ -4,6 +4,8 @@ Bienvenidos a la Wiki - By TopicosPL
 
 * Casos de Uso [Aca!](https://github.com/TAISPL2021/GeneralProductsSF/wiki/Casos-de-Uso)
 
+* Historias De Usuario [Aca!](https://github.com/TAISPL2021/GeneralProductsSF/wiki/Historias-de-usuario)
+
 * Matriz de Productos [Aca!](https://github.com/TAISPL2021/GeneralProductsSF/wiki/Matriz-de-productos)
 
 * Línea Productos Software [Aca!](https://github.com/TAISPL2021/GeneralProductsSF/wiki/Linea-de-Productos-Software)
