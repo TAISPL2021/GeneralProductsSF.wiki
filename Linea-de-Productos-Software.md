@@ -23,9 +23,9 @@ Línea de Productos de Software
 ## 3. Variabilidad
 ![ArbolVariabilidad](https://github.com/TAISPL2021/GeneralProductsSF/blob/main/Diagrams/ArbolVariabilidad.png)
 
-- #Total de Configuraciones= 336 
-- #Total de Configuraciones (Todo Opcional) = 1024
-- Factor de Variabilidad = 0.33
+- #Total de Configuraciones= 1568 
+- #Total de Configuraciones (Todo Opcional) = 4096
+- Factor de Variabilidad = 0.38
 ## 4. Familia de Productos
 - 1era Version
 	|      Subsistema| Caso de uso| P1 - Básico | P2 - Intermedio |P3 - Completo|
