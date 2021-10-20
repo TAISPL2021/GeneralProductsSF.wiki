@@ -21,6 +21,8 @@ Línea de Productos de Software
 - Pedidos **Incluye** Facturación
 - Pago Electrónico **Incluye** (Facturación && Pedidos)
 ## 3. Variabilidad
+![ArbolVariabilidad](https://github.com/TAISPL2021/GeneralProductsSF/blob/main/Diagrams/ArbolVariabilidad.png)
+
 - #Total de Configuraciones= 336 
 - #Total de Configuraciones (Todo Opcional) = 1024
 - Factor de Variabilidad = 0.33
