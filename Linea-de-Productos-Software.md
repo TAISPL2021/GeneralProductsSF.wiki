@@ -34,16 +34,21 @@ Línea de Productos de Software
 - 1era Version
 	|      Subsistema| Caso de uso| P1 - Básico | P2 - Intermedio |P3 - Completo|
 	| :---: | :---: | :---: |:---: |:---: |
-	| 	  Autenticación| Registro | **x**|**x**|**x**|
-	| 	  Autenticación| Gestionar Cuenta| **x**|**x**|**x**|
-	| 	  Autenticación| Administración de Usuario| |**x**|**x**|
+	| 	  Autenticación| Registro de Usuario | **x**|**x**|**x**|
+	| 	  Autenticación| Gestión de Perfil| **x**|**x**|**x**|
+	| 	  Autenticación| Inicio Sesión|**x**|**x**|**x**|
 	| 	  Catálogo| Visualizar Productos |**x** |**x**|**x**|
-	| 	  Catálogo| Gestionar Pedidos | |**x**|**x**|
-	| 	  Administración| Facturación | |**x**|**x**|
-	| 	  Administración| Gestión de Inventarios| ||**x**|
-	| 	  Administración| Promoción| ||**x**|
-	| 	  Pago Electrónico| Gestión de Pagos| ||**x**|
-	| 	  Reportes| Gestión de Reportes| |**x**|**x**|
+	| 	  Catálogo| Buscar Productos |**x**|**x**|**x**|
+	| 	  Catálogo| Comprar Productos | |**x**|**x**|
+	| 	  Inventario| Añadir producto|**x** |**x**|**x**|
+	| 	  Inventario| Eliminar producto|**x** |**x**|**x**|
+	| 	  Inventario| Actualizar producto|**x** |**x**|**x**|
+	| 	  Administración| Generar factura| |**x**|**x**|
+	| 	  Administración| Crear promoción|||**x**|
+	| 	  Administración| Administrar usuarios registrados|||**x**|
+	| 	  Administración| Administrar pedidos|||**x**|
+	| 	  Pago Electrónico| Gestionar pagos|||**x**|
+	| 	  Reporte| Gestionar reportes||**x**|**x**|
 
   - Producto #1 -> Básico
 
