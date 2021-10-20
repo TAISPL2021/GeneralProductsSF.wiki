@@ -20,6 +20,6 @@ Para la correcta interpretación del diagrama es necesario entender la nomenclat
 - **Reportes *(opcional)*:** Este módulo permitirá al usuario administrador la gestión de los reportes, se podrán listar, generar reportes mensuales/anuales , Eliminar reporte o Buscar reporte.
 
 
-![Use Case Diagram](https://github.com/TAISPL2021/GeneralProductsSF/blob/main/Diagrams/UseCase-diagram.png)
+![Use Case Diagram](https://github.com/TAISPL2021/GeneralProductsSF/blob/main/Diagrams/UseCase-diagram%20v2.png)
 
 Para mayor información : [Historias de usuario](https://github.com/TAISPL2021/GeneralProductsSF/wiki/Historias-de-usuario)
