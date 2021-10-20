@@ -5,7 +5,7 @@ Diagrama de Componentes
 Describe a grandes rasgos los componentes que intervienen dentro de los diferentes productos que pueden ser generados por la línea de productos de software (SPL).
 
 ## Leyenda
-En este apartado, se indica el tipo la momeclatura para componentes **Kernel** o **Opcional**
+En este apartado, se indica el tipo de nomenclatura para los componentes **Kernel** u **Opcional**
 
    ![Leyenda](https://github.com/TAISPL2021/GeneralProductsSF/blob/main/Diagrams/DC_Leyenda.png)
 
