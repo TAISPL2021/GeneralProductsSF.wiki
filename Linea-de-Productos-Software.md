@@ -22,8 +22,8 @@ Línea de Productos de Software
 - Reportes
 	
 ## 2. Restricciones
-- Pedidos **Incluye** Facturación
-- Pago Electrónico **Incluye** (Facturación && Pedidos)
+- ComprarProductos **Incluye** Facturación
+- Pago Electrónico **Incluye** (Facturación && ComprarProductos)
 ## 3. Variabilidad
 ![ArbolVariabilidad](https://github.com/TAISPL2021/GeneralProductsSF/blob/main/Diagrams/ArbolVariabilidad.png)
 
