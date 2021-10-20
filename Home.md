@@ -1,6 +1,6 @@
 Bienvenidos a la Wiki - By TopicosPL
 
-![Version](https://img.shields.io/badge/Version-1.0.0-green)
+![Version](https://img.shields.io/badge/Version-2.0.0-green)
 
 * Casos de Uso [Aca!](https://github.com/TAISPL2021/GeneralProductsSF/wiki/Casos-de-Uso)
 
